@@ -44,3 +44,4 @@ influxdb:1.11.8
 --platform=linux/amd64 freeradius/freeradius-server:3.2.8
 --platform=linux/amd64 debian:11
 --platform=linux/amd64 almalinux:8
+--platform=linux/amd64 xiaoymin/knife4j:v2.0.2
