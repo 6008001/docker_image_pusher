@@ -23,6 +23,7 @@ influxdb:1.11.8
 --platform=linux/arm64 postgres:15.10
 --platform=linux/arm64 tdengine/tsdb:3.3.8.4
 --platform=linux/arm64 openresty/openresty:1.27.1.2-0-focal
+--platform=linux/arm64 openresty/openresty:1.31.1.1-bookworm-fat
 --platform=linux/arm64 influxdb:2.4
 --platform=linux/arm64 qiuchenjun/hgdb-see:4.5.10.3
 --platform=linux/arm64 debian:11
@@ -39,6 +40,7 @@ influxdb:1.11.8
 --platform=linux/amd64 postgres:15.10
 --platform=linux/amd64 tdengine/tsdb:3.3.8.4
 --platform=linux/amd64 openresty/openresty:1.27.1.2-0-focal
+--platform=linux/amd64 openresty/openresty:1.31.1.1-bookworm-fat
 --platform=linux/amd64 influxdb:2.4
 --platform=linux/amd64 qiuchenjun/hgdb-see:4.5.10.3
 --platform=linux/amd64 freeradius/freeradius-server:3.2.8
